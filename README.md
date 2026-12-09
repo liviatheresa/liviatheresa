@@ -1,36 +1,23 @@
-# Hi, I'm Livia Theresa 👋
+# Hi, I'm Livia Theresa
 
-Leader. Builder. Problem-solver.
-
-Second-year B.Tech CSE (Data Science) student at Christ College of Engineering, Irinjalakuda.
-I build things, lead teams, and get things done.
-
----
-
-## 🛠 What I'm working with
+Second-year B.Tech CSE (Data Science) student at Christ College of Engineering, Irinjalakuda. I'm interested in using data to understand people and teams, and in the management side of tech.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 
----
+## Featured project
 
-## 📌 Projects
+**Anchor: Workforce Retention Risk Dashboard**
+Predicts which employees may leave and explains why, using Python, scikit-learn and Streamlit. It compares four models and includes a fairness view and privacy controls.
+[View the repo](https://github.com/liviatheresa/workforce-retention-risk-dashboard)
 
-**Django Web Project**
-A fully functional website built with Django as part of my coursework at Christ College of Engineering.
+## Other projects
 
----
+- **Django web project**: a website built for college coursework
 
-## 🎯 What I'm focused on
+## Currently learning
 
-- Building my foundation in Data Science and Machine Learning
-- Exploring entrepreneurship and tech leadership
-- Open to internships and research collaborations
+SQL, pandas and data structures
 
----
+## Contact
 
-## 📫 Reach me
-
-- 🔗 LinkedIn: [linkedin.com/in/livia-theresa](https://linkedin.com/in/livia-theresa)
-- 📧 Email: liviatheresa2020@gmail.com
+LinkedIn: [linkedin.com/in/livia-theresa](https://linkedin.com/in/livia-theresa)
