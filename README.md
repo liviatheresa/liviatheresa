@@ -13,6 +13,7 @@ Predicts which employees may leave and explains why, using Python, scikit-learn 
 ## Other projects
 
 - **Django web project**: a website built for college coursework
+- **The Last Alibi**: a detective game (work in progress) · [live demo](https://the-last-alibi-ecru.vercel.app)
 
 ## Currently learning
 
