@@ -6,7 +6,7 @@ Second-year B.Tech CSE (Data Science) student at Christ College of Engineering, 
 
 ## Featured project
 
-**Anchor: Workforce Retention Risk Application-**
+**Anchor: Workforce Retention Risk Application:-**
 Predicts which employees may leave and explains why, using Python, scikit-learn and Streamlit. It compares four models and includes a fairness view and privacy controls.
 [View the repo](https://github.com/liviatheresa/workforce-retention-risk-dashboard)
 
