@@ -10,12 +10,12 @@ Second-year B.Tech CSE (Data Science) student at Christ College of Engineering, 
 
 ## Featured project
 
-**Anchor: Workforce Retention Risk Application:-**
+**Anchor: Workforce Retention Risk Application:**
 Predicts which employees may leave and explains why, using Python, scikit-learn and Streamlit. It compares four models and includes a fairness view and privacy controls.
 [View the repo](https://github.com/liviatheresa/workforce-retention-risk-dashboard)
 
 
-**House_Price_Prediction_System:-**
+**House_Price_Prediction_System:**
 A machine learning project using Linear Regression to predict house prices (MEDV). It uses visual analysis to find skewed features, applies a log transformation (np.log1p) to normalize them, and evaluates how this preprocessing improves the model's accuracy.
 [View the repo](https://github.com/liviatheresa/House_Price_Prediction_System)
 
