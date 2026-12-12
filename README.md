@@ -8,7 +8,7 @@ Second-year B.Tech CSE (Data Science) student at Christ College of Engineering, 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
-## Featured project
+## Featured projects
 
 **Anchor: Workforce Retention Risk Application:**
 Predicts which employees may leave and explains why, using Python, scikit-learn and Streamlit. It compares four models and includes a fairness view and privacy controls.
